@@ -1,0 +1,26 @@
+COUNTRY POPULATION ANALYSIS REPORT
+=============================================
+
+Total records: 239
+Total population: 8,075,911,867
+Average population: 33,790,426
+Median population: 5,557,096
+
+TOP 10 POPULATED COUNTRIES
+      Country  Population
+        India  1429404000
+        China  1404890000
+United States   341784857
+    Indonesia   290125073
+     Pakistan   241499431
+      Nigeria   223800000
+       Brazil   214211951
+   Bangladesh   169828911
+       Russia   146028325
+       Mexico   131231919
+
+POPULATION CATEGORY ANALYSIS
+Population_Category  Number_of_Countries  Total_Population  Average_Population
+        10M to 100M                   79        2488180901        3.149596e+07
+  Above 100 Million                   16        5269102323        3.293189e+08
+   Below 10 Million                  144         318628643        2.212699e+06
